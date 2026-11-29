@@ -1041,14 +1041,4 @@
 })();
 </script>
 
-<script>
-(function () {
-  document.addEventListener("click", function (e) {
-    var t = e.target;
-    var a = t.closest ? t.closest('a[href^="tel:"], a[href^="sms:"]') : null;
-    if (!a) return;
-    if (window.fbq) fbq("track", "Contact");
-    if (window.gtag) gtag("event", "contact_click", { link_type: a.href.indexOf("tel:") === 0 ? "call" : "sms" });
-  });
-})();
-</script>
+<script src="../assets/js/main.js"></script>
